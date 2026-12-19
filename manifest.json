@@ -1,0 +1,37 @@
+{
+  "slug": "pdf-batch-compressor-merger",
+  "product_name": "Zanpath PDF Batch Compressor & Merger",
+  "product_name_zh": "Zanpath PDF 离线批量压缩与合并工具",
+  "category": "PDF / Office",
+  "version": "1.1.0",
+  "exe_name": "ZanpathPdfBatchStudio.exe",
+  "exe_size_bytes": 23076817,
+  "exe_size_mb": 22.01,
+  "exe_sha256": "EC6F032371512CF9DC66DA07299F011AB114A3D63FBC2252FE1112BB391F87A1",
+  "r2_download_url": "https://dl.zanpath.com/tools/pdf-batch-compressor-merger/ZanpathPdfBatchStudio.exe",
+  "pricing": {
+    "one_time_usd": 24.9,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "pdf-compressor",
+    "pdf-merger",
+    "pdf-splitter",
+    "images-to-pdf",
+    "offline-pdf",
+    "windows-portable"
+  ]
+}
